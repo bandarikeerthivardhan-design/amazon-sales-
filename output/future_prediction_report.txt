@@ -1,0 +1,37 @@
+
+FUTURE PREDICTION REPORT
+==================================================
+
+Model Used:
+Random Forest Regressor
+
+Prediction Target:
+Product Rating
+
+Features Used:
+1. Discounted Price
+2. Actual Price
+3. Discount Percentage
+4. Rating Count
+5. Saving Amount
+6. Description Length
+7. Review Length
+
+Model Accuracy Metrics
+
+MAE  : 0.1764539249146759
+
+RMSE : 0.2651071069530137
+
+R2 Score : 0.13929364957318557
+
+Conclusion:
+The model predicts future product ratings based on
+pricing, discounts, reviews, and customer engagement.
+
+Generated Files:
+
+1. actual_vs_predicted.png
+2. predicted_vs_actual.csv
+3. analysis_report.txt
+4. future_prediction_report.txt

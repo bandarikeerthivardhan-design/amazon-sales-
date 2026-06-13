@@ -1,0 +1,52 @@
+
+AMAZON SALES ANALYSIS REPORT
+==================================================
+
+Dataset Shape:
+(1465, 19)
+
+Average Product Rating:
+4.10
+
+Average Discount:
+47.69%
+
+Average Selling Price:
+₹3125.31
+
+Average Original Price:
+₹5444.99
+
+MODEL PERFORMANCE
+==================================================
+
+MAE: 0.1764539249146759
+
+MSE: 0.07028177815699664
+
+RMSE: 0.2651071069530137
+
+R2 Score: 0.13929364957318557
+
+TOP 5 CATEGORIES
+==================================================
+
+category
+Computers&Accessories|Accessories&Peripherals|Cables&Accessories|Cables|USBCables    233
+Electronics|WearableTechnology|SmartWatches                                           76
+Electronics|Mobiles&Accessories|Smartphones&BasicMobiles|Smartphones                  68
+Electronics|HomeTheater,TV&Video|Televisions|SmartTelevisions                         63
+Electronics|Headphones,Earbuds&Accessories|Headphones|In-Ear                          52
+Name: count, dtype: int64
+
+FEATURE IMPORTANCE
+==================================================
+
+            Feature  Importance
+       rating_count    0.260658
+      review_length    0.162388
+ description_length    0.161425
+      saving_amount    0.119580
+discount_percentage    0.113573
+   discounted_price    0.101642
+       actual_price    0.080735
